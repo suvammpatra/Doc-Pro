@@ -28,7 +28,6 @@ def chatbot():
     return render_template('index.html')  # Ensure 'chatbot.html' exists in the templates folder
 
 # Set your OpenAI API key (replace 'your-api-key' with your actual key)
-openai.api_key = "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"
 
 # Load doctor data from CSV
 def load_doctors():
@@ -607,7 +606,7 @@ def translate_text():
 
 
         # Send email
-MAILGUN_API_KEY = 'a74494a3b6fadba08d913359e5257542-0920befd-c67a0f74'  # Replace with your Mailgun API key
+MAILGUN_API_KEY = ''  # Replace with your Mailgun API key
 MAILGUN_DOMAIN = 'sandboxdbd9fa4c513c4e7d93828e5ef975de05.mailgun.org'  # Replace with your Mailgun domain
 
 def send_email_with_mailgun(content, recipient_email):
