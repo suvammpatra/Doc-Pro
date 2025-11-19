@@ -606,8 +606,7 @@ def translate_text():
 
 
         # Send email
-MAILGUN_API_KEY = ''  # Replace with your Mailgun API key
-MAILGUN_DOMAIN = 'sandboxdbd9fa4c513c4e7d93828e5ef975de05.mailgun.org'  # Replace with your Mailgun domain
+ # Replace with your Mailgun domain
 
 def send_email_with_mailgun(content, recipient_email):
     url = f'https://api.mailgun.net/v3/{MAILGUN_DOMAIN}/messages'
